@@ -94,7 +94,7 @@ My goal is simple: write clean code, build reliable software, and grow into a so
 <h2 align="center">⟡ GitHub Stats ⟡</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Denji-chan&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&border_color=30363d%22%20alt=%22GitHub%20Stats" />
+  <img height="170" src="https://github-readme-stats-fast.vercel.app/api?username=Denji-chan&show_icons=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&ring_color=ffffff&border_radius=6" />
   <img height="170" src="https://streak-stats.demolab.com?user=Denji-chan&background=000000&border=30363d&stroke=30363d&ring=FFFFFF&fire=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=FFFFFF&sideLabels=FFFFFF&dates=8B949E" alt="GitHub Streak" />
 </p>
 <p align="center">
